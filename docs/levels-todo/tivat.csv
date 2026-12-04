@@ -1,13 +1,13 @@
 rank,osm,label,building,neighbours_affected,winter_sun_hours,sea_directions,neighbours,lon,lat
 1,https://www.openstreetmap.org/way/193683085,building near Hercegnovska,yes,8,14.5,2,63,18.696040,42.439760
-2,https://www.openstreetmap.org/way/258789867,building near Бјелила,yes,7,17.2,0,29,18.665786,42.405702
+2,https://www.openstreetmap.org/way/258789867,building near Bjelila,yes,7,17.2,0,29,18.665786,42.405702
 3,https://www.openstreetmap.org/way/193683050,building near Podgorička,yes,7,10,0,60,18.695309,42.441267
 4,https://www.openstreetmap.org/way/193876415,building near Zagrebačka,yes,7,9,2,69,18.694698,42.440327
 5,https://www.openstreetmap.org/way/193467288,building near Mažina III,yes,7,4.7,5,42,18.704363,42.435615
 6,https://www.openstreetmap.org/way/192084332,building,yes,6,13.2,0,26,18.671142,42.398651
 7,https://www.openstreetmap.org/way/192084334,building,yes,6,12.7,0,58,18.670935,42.397375
 8,https://www.openstreetmap.org/way/193683200,building near Jurija Gagarina,yes,6,10.2,0,64,18.695614,42.439700
-9,https://www.openstreetmap.org/way/1065345550,building,yes,6,9.3,3,35,18.702969,42.405639
+9,https://www.openstreetmap.org/way/1065345550,building,yes,6,9.3,3,37,18.702969,42.405639
 10,https://www.openstreetmap.org/way/193683203,building near Jurija Gagarina,yes,6,8.7,2,62,18.695843,42.439494
 11,https://www.openstreetmap.org/way/193645148,building near Kalimanjska II,yes,6,8.2,0,55,18.704014,42.428791
 12,https://www.openstreetmap.org/way/97209241,building,yes,6,7.7,0,58,18.671247,42.397577
@@ -32,7 +32,7 @@ rank,osm,label,building,neighbours_affected,winter_sun_hours,sea_directions,neig
 31,https://www.openstreetmap.org/way/1211283911,building near Aerodromska,yes,5,8.5,0,20,18.716023,42.414846
 32,https://www.openstreetmap.org/way/252332400,detached near Šetalište Seljanovo,detached,5,8.2,0,41,18.687415,42.439880
 33,https://www.openstreetmap.org/way/1211283404,building near Bradasevo,yes,5,7.3,3,25,18.711647,42.424294
-34,https://www.openstreetmap.org/way/258789846,building near Бјелила,yes,5,7.3,0,29,18.665650,42.405733
+34,https://www.openstreetmap.org/way/258789846,building near Bjelila,yes,5,7.3,0,29,18.665650,42.405733
 35,https://www.openstreetmap.org/way/486108450,building near Učuri,yes,5,7.3,0,43,18.701634,42.432720
 36,https://www.openstreetmap.org/way/1211283159,building near Kalimanjska III,yes,5,7.3,0,43,18.702295,42.428159
 37,https://www.openstreetmap.org/way/192084348,building,yes,5,7.3,0,26,18.671330,42.398590
@@ -53,7 +53,7 @@ rank,osm,label,building,neighbours_affected,winter_sun_hours,sea_directions,neig
 52,https://www.openstreetmap.org/way/194016376,building near Mažina III,yes,5,5.5,3,43,18.703217,42.435416
 53,https://www.openstreetmap.org/way/239493084,building near Kalimanjska,yes,5,5.3,1,51,18.703559,42.425738
 54,https://www.openstreetmap.org/way/193683035,building near Cetinjska,yes,5,5.3,4,51,18.696901,42.439101
-55,https://www.openstreetmap.org/way/97210512,building near Гошићи III,yes,5,5.3,1,20,18.662072,42.397834
+55,https://www.openstreetmap.org/way/97210512,building near Gošići III,yes,5,5.3,1,20,18.662072,42.397834
 56,https://www.openstreetmap.org/way/194016400,detached near Obala Filipa Miloševića,detached,5,5.3,1,31,18.687329,42.444237
 57,https://www.openstreetmap.org/way/193876548,building near Zagrebačka,yes,5,5.3,0,35,18.694147,42.440798
 58,https://www.openstreetmap.org/way/193876396,building near Kamelija (Donja Lastva),yes,5,5.2,0,26,18.688720,42.442613
@@ -93,7 +93,7 @@ rank,osm,label,building,neighbours_affected,winter_sun_hours,sea_directions,neig
 92,https://www.openstreetmap.org/way/1079760009,retail near Jurija Gagarina,retail,5,1.8,5,51,18.695581,42.438344
 93,https://www.openstreetmap.org/way/192084403,building,yes,4,13.2,0,55,18.671249,42.396774
 94,https://www.openstreetmap.org/way/1211283882,building near Bonići II,yes,4,11.3,0,21,18.712116,42.419169
-95,https://www.openstreetmap.org/way/1065345528,building,yes,4,11,0,25,18.702186,42.406037
+95,https://www.openstreetmap.org/way/1065345528,building,yes,4,11,0,27,18.702186,42.406037
 96,https://www.openstreetmap.org/way/247581996,apartments near Obala Filipa Miloševića,apartments,4,10.8,1,34,18.687181,42.446250
 97,https://www.openstreetmap.org/way/193644972,building near Gornji Kalimanj III,yes,4,10.8,0,56,18.704716,42.427550
 98,https://www.openstreetmap.org/way/1080930265,building,yes,4,10.2,1,20,18.711150,42.399942
